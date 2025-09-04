@@ -47,11 +47,11 @@ footer{
     background-color: deepskyblue;
 }
 
-@media only screen and (max-height: 600px){
+@media only screen and (max-width: 600px){
     .raccolta{
         grid-template-rows: 20%;
-        grid-column: 100%;
     }
+
     nav{
         grid-column: 1 / span 3;
     }
@@ -60,6 +60,26 @@ footer{
     }
     aside{
         grid-column: 1 / span 3;
+    }
+    
+}
+
+@media only screen and (min-width: 768px){
+    .raccolta{
+        grid-template-rows: 20%;
+        grid-template-columns: 50% 50%;
+    }
+    main{
+        grid-row: 2;
+        grid-column: 1 / span 2;
+    }
+    nav{
+        grid-row: 3;
+        grid-column: 1/2;
+    }
+    aside{
+        grid-row: 3;
+        grid-column: 2;
     }
     
 }
